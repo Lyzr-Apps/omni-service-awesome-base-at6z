@@ -1,0 +1,50 @@
+{
+  "agents": [
+    {
+      "node_id": "chat_agent",
+      "agent_id": "69995baca63b170a3b816fce",
+      "name": "Chat Support Agent",
+      "type": "text",
+      "has_knowledge_base": true,
+      "rag_id": "69995b8ee12ce168202fcf07",
+      "rag_name": "omniservebusinessknowledgebase003g",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "voice_config": null,
+      "image_output_config": null,
+      "file_output": false
+    },
+    {
+      "node_id": "voice_agent",
+      "agent_id": "69995bacdb37e68c87a52dd0",
+      "name": "Voice Support Agent",
+      "type": "voice",
+      "has_knowledge_base": true,
+      "rag_id": "69995b8ee12ce168202fcf07",
+      "rag_name": "omniservebusinessknowledgebase003g",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "alloy"
+      },
+      "image_output_config": null,
+      "file_output": false
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "69995b8ee12ce168202fcf07",
+      "rag_name": "omniservebusinessknowledgebase003g",
+      "name": "OmniServe Business Knowledge Base",
+      "description": "Contains business FAQs, product documentation, order policies, return/refund procedures, and billing information for customer service agents.",
+      "used_by_agents": [
+        "69995baca63b170a3b816fce",
+        "69995bacdb37e68c87a52dd0"
+      ]
+    }
+  ],
+  "schedules": []
+}

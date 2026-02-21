@@ -1,0 +1,20 @@
+{
+  "agent_name": "Chat Support Agent",
+  "agent_id": "69995baca63b170a3b816fce",
+  "description": "Handles live website chat inquiries \u2014 answers product questions, order tracking, returns, and billing issues using the knowledge base. Detects sensitive topics (refunds, account closures) and escalates to human with context summary.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "escalated": "boolean",
+    "escalation_reason": "string",
+    "escalation_summary": "string"
+  },
+  "example_response": {
+    "message": "The agent response message to the customer",
+    "escalated": false,
+    "escalation_reason": "Reason for escalation if applicable",
+    "escalation_summary": "Context summary for the human agent if escalated"
+  }
+}
